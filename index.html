@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hausaufgabe</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1><u>JS Arrays und Objekte</u></h1>
+    <h2>Aufgabe 1: Die Sammlung (Arrays)</h2>
+    <p>
+      <b>1. Erstellen:</b> 
+      <br>
+      Erstelle ein Array namens `travelList`. Fülle es mit
+      3 Reisezielen (Strings), die du besuchen möchtest (z. B. `"London"`,
+      `"Tokio"`, `"New York"`).
+    </p>
+    <p>
+      <b>2. Lesen:</b> 
+      <br>
+      Benutze `console.log`, um das <b>erste</b> Reiseziel und das
+      <b>dritte</b> Reiseziel auszugeben.
+    </p>
+    <p>
+      <b>3. Ändern:</b> 
+      <br>
+      Du hast es dir anders überlegt! Überschreibe das zweite
+      Reiseziel mit einer neuen Stadt (ändere z. B. „Tokio“ in „Sydney“).
+    </p>
+    <p>
+      <b>4. Prüfen:</b> 
+      <br>
+      Logge das gesamte Array in die Konsole, um die Änderung
+      zu sehen.
+    </p>
+
+    <h3>Aufgabe 2: Der Daten-Verarbeiter (Iteration)</h3>
+    <p><u>Teil A: Der Preis-Checker (`forEach`)</u></p>
+
+    <p>
+      1. Erstelle ein Array namens `prices` mit diesen Zahlen: `[10, 20, 50,
+      100]`.
+    </p>
+    <p>
+      2. Verwende die Methode `.forEach()`, um durch das Array zu laufen
+      (loopen).
+    </p>
+    <p>
+      3. Schreibe innerhalb des Loops ein `console.log`, das Folgendes ausgibt:
+      `"Der Preis ist: [Zahl] €"`.
+    </p>
+
+    <p><u>Teil B: Die Rabatt-Maschine (`map`)</u></p>
+    <p>1. Verwende dasselbe `prices` Array.</p>
+    <p>
+      2. Nutze die Methode `.map()`, um ein <b>neues Array</b> namens `salePrices`
+      zu erstellen.
+    </p>
+    <p>
+      3. Gib innerhalb der Map-Funktion den Preis geteilt durch 2 zurück (50%
+      Rabatt).
+    </p>
+    <p>
+      4. Logge das neue `salePrices` Array in die Konsole. Du solltest `[5, 10,
+      25, 50]` sehen.
+    </p>
+
+    <h3>Aufgabe 3: Der Bauplan (Objekte)</h3>
+
+    <p>
+      <b>1. Erstellen:</b>
+      <br />
+      Erstelle ein Objekt namens `book`, das dein Lieblingsbuch beschreibt. Es
+      sollte Schlüssel (Keys) für Folgendes haben: - `title` (String) - `author`
+      (String) - `pages` (Number / Zahl) - `isRead` (Boolean / Wahrheitswert).
+    </p>
+
+    <p>
+      <b> 2. Lesen (Punkt-Notation):</b>
+      <br />
+      Logge den `title` und den `author` in die Konsole, indem du die
+      Punkt-Syntax `.` verwendest.
+    </p>
+    <p>
+      <b>3. Lesen (Klammer-Notation):</b>
+      <br />
+      Logge die Seitenanzahl (`pages`) unter Verwendung der Klammer-Syntax
+      `["pages"]`.
+    </p>
+    <p>
+      <b>4. Hinzufügen:</b>
+      <br />
+      Du hast die Sprache vergessen! Füge dem Objekt eine neue Eigenschaft
+      `language` hinzu und setze sie auf `"Deutsch"` (oder die entsprechende
+      Sprache).
+    </p>
+    <p>
+      <b>5. Löschen:</b>
+      <br />
+      Du hast das Buch fertig gelesen und brauchst den Status nicht mehr. Lösche
+      die Eigenschaft `isRead` aus dem Objekt.
+    </p>
+    <p>
+      <b>6. Prüfen:</b>
+      <br />
+      Logge das gesamte `book` Objekt, um das Endergebnis zu sehen.
+    </p>
+
+    <h3>Aufgabe 4: Das Master-Archiv (Verschachtelte Daten)</h3>
+    <p>
+      <b>1. Erstellen:</b>
+      <br />
+      Erstelle ein Array namens `contacts`. Füge innerhalb dieses Arrays <b>3
+      Objekte</b> hinzu. Jedes Objekt soll eine Person repräsentieren und so
+      aussehen:
+      <pre>
+     {
+  name: "Alice",
+  number: "123-456",
+  hobbies: ["Lesen", "Wandern"] // Ein Array in einem Objekt!
+}
+      </pre>
+      <i>(Stelle sicher, dass du 3 verschiedene Personen mit unterschiedlichen
+      Hobbys erstellst).</i>    
+    </p>
+    <p>
+      <b>2. Tiefer Zugriff:</b> 
+      <br>
+      - Logge den <b>Namen</b> der <b>ersten</b> Person im
+      Array.
+      <br> 
+      - Logge das <b>erste Hobby</b> der <b>zweiten</b> Person. 
+      <br><i>
+        (Hinweis:
+      `contacts[1].hobbies[0]`).</i>
+    </p>
+    <p>
+      <b>3. Manipulation:</b>
+      <br>
+      - Die dritte Person hat eine neue Nummer.
+      <br>
+      Aktualisiere die Eigenschaft `number` des <b>dritten</b> Objekts im Array. 
+      <br>
+      - Füge dem `hobbies`-Array der <b>ersten</b> Person ein neues Hobby hinzu,
+      indem du `.push()` benutzt <i>(z. B. `contacts[0].hobbies.push("Gaming")`)</i>. 
+    </p>
+    <p>
+      <b>4. Finaler Log:</b>
+      <br> Gib das gesamte `contacts` Array in der Konsole aus,
+      um deine komplexe Datenstruktur zu überprüfen.
+    </p>
+  </body>
+</html>
